@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108209165046779904",
+        "3_2108209165336297472"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2108209184671932700",
+    "created_at": "2026-10-08T14:53:32.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T15:53:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108209184671932700"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ieP8wARNuK",
+          "end": 38,
+          "expanded_url": "https://x.com/a23937117/status/2108209184671932700/photo/1",
+          "media_key": "3_2108209165046779904",
+          "start": 15,
+          "url": "https://t.co/ieP8wARNuK"
+        },
+        {
+          "display_url": "pic.x.com/ieP8wARNuK",
+          "end": 38,
+          "expanded_url": "https://x.com/a23937117/status/2108209184671932700/photo/1",
+          "media_key": "3_2108209165336297472",
+          "start": 15,
+          "url": "https://t.co/ieP8wARNuK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108209184671932700",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108209165046779904"
+      },
+      {
+        "media_key": "3_2108209165336297472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "但是一个人喝两杯真的很爽啊！ https://t.co/ieP8wARNuK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 713,
+        "media_key": "3_2108209165046779904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHdENrWEAAtSdr.jpg",
+        "width": 992
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2108209165336297472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHdEOwXwAAc9Y9.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108209165046779904",
+            "3_2108209165336297472"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2108209184671932700",
+        "created_at": "2026-10-08T14:53:32.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:53:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108209184671932700"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ieP8wARNuK",
+              "end": 38,
+              "expanded_url": "https://x.com/a23937117/status/2108209184671932700/photo/1",
+              "media_key": "3_2108209165046779904",
+              "start": 15,
+              "url": "https://t.co/ieP8wARNuK"
+            },
+            {
+              "display_url": "pic.x.com/ieP8wARNuK",
+              "end": 38,
+              "expanded_url": "https://x.com/a23937117/status/2108209184671932700/photo/1",
+              "media_key": "3_2108209165336297472",
+              "start": 15,
+              "url": "https://t.co/ieP8wARNuK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108209184671932700",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108209165046779904"
+          },
+          {
+            "media_key": "3_2108209165336297472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "但是一个人喝两杯真的很爽啊！ https://t.co/ieP8wARNuK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2108209184671932700",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 181,
+          "like_count": 1463,
+          "listed_count": 2,
+          "media_count": 241,
+          "tweet_count": 809
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

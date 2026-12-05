@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117715751389831168"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "conversation_id": "2117715770868216089",
+    "created_at": "2026-11-03T20:29:19.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T21:29:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117715770868216089"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6pqOfTByVi",
+          "end": 49,
+          "expanded_url": "https://x.com/a23937117/status/2117715770868216089/video/1",
+          "media_key": "13_2117715751389831168",
+          "start": 26,
+          "url": "https://t.co/6pqOfTByVi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117715770868216089",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2117715751389831168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "能不能来个人说好喜欢你，然后开始莫名其妙的给我打钱 https://t.co/6pqOfTByVi"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4040,
+        "height": 1280,
+        "media_key": "13_2117715751389831168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117715751389831168/img/HkcAOxbsPlIwANvs.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117715751389831168/vid/avc1/320x568/HYwYHCYviZN_3TJR.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117715751389831168/vid/avc1/480x852/HJ0bS6aRQDdOdmtm.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117715751389831168/vid/avc1/720x1280/OSyE8HjWdTvelPVa.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117715751389831168/pl/yAvjGkcpngN2pfFL.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117715751389831168"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "conversation_id": "2117715770868216089",
+        "created_at": "2026-11-03T20:29:19.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T21:29:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117715770868216089"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6pqOfTByVi",
+              "end": 49,
+              "expanded_url": "https://x.com/a23937117/status/2117715770868216089/video/1",
+              "media_key": "13_2117715751389831168",
+              "start": 26,
+              "url": "https://t.co/6pqOfTByVi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117715770868216089",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117715751389831168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "能不能来个人说好喜欢你，然后开始莫名其妙的给我打钱 https://t.co/6pqOfTByVi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2117715770868216089",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 913,
+          "following_count": 179,
+          "like_count": 1464,
+          "listed_count": 2,
+          "media_count": 258,
+          "tweet_count": 841
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1442350932977610752",
+    "conversation_id": "2117572260349521987",
+    "created_at": "2026-11-03T21:24:57.000Z",
+    "display_text_range": [
+      27,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T22:24:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117729769496408389"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2089043278486450176",
+          "start": 0,
+          "username": "evilcat1738"
+        },
+        {
+          "end": 26,
+          "id": "1881022435795058688",
+          "start": 13,
+          "username": "xioy31949631"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117729769496408389",
+    "in_reply_to_user_id": "2089043278486450176",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117656760366580174",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@evilcat1738 @xioy31949631 别笑了，我自杀真吃了，到医院icu三日游"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442350932977610752",
+        "conversation_id": "2117572260349521987",
+        "created_at": "2026-11-03T21:24:57.000Z",
+        "display_text_range": [
+          27,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T22:24:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117729769496408389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2089043278486450176",
+              "start": 0,
+              "username": "evilcat1738"
+            },
+            {
+              "end": 26,
+              "id": "1881022435795058688",
+              "start": 13,
+              "username": "xioy31949631"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117729769496408389",
+        "in_reply_to_user_id": "2089043278486450176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117656760366580174",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@evilcat1738 @xioy31949631 别笑了，我自杀真吃了，到医院icu三日游"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089043278486450176",
+        "conversation_id": "2117572260349521987",
+        "created_at": "2026-11-03T16:34:50.000Z",
+        "display_text_range": [
+          14,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:34:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117656760366580174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1881022435795058688",
+              "start": 0,
+              "username": "xioy31949631"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117656760366580174",
+        "in_reply_to_user_id": "1881022435795058688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 210,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117572260349521987",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xioy31949631 什么时候吃100t碳酸锂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2117729769496408389",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 913,
+          "following_count": 179,
+          "like_count": 1465,
+          "listed_count": 2,
+          "media_count": 257,
+          "tweet_count": 842
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T17:36:35.000Z",
+        "description": "#泛性恋#od蛆💊#外烟售卖#一个啥子#电子烟售卖#尼古丁重度依赖🚬#穷逼#重度躁郁#欢迎fo\n（喜欢玉米片和pr）\n哪天不说话就是号封了要不然是关精神病院了或者死了\n无价之宝👉黏黏👈千金不换",
+        "id": "2089043278486450176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117711004104905119",
+        "name": "ʚᜊ✞ Devilcat ✞ᜊɞ ⁺",
+        "pinned_tweet_id": "2117152257678639237",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089043278486450176/1793283363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111712980916457472/E3Pk0Wm7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 53,
+          "like_count": 532,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 296
+        },
+        "url": "",
+        "username": "evilcat1738",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2117584829617451045",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117148293453303808/5NOM1cN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 584,
+          "following_count": 441,
+          "like_count": 174,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 407
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

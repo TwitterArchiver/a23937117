@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1442350932977610752",
+    "conversation_id": "2108829508644053182",
+    "created_at": "2026-10-10T07:58:29.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T08:58:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108829508644053182"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lovelys2795828…",
+          "end": 80,
+          "expanded_url": "https://twitter.com/lovelys27958283/status/2108528305339334794",
+          "start": 57,
+          "url": "https://t.co/VVuffoQVch"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108829508644053182",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108528305339334794",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "最后要照顾你爸的是你妈，要在医院跑来跑去是你妈，要处理后事的是你妈，你和你爸这个傻逼早点去了让你妈享福也是应该的 https://t.co/VVuffoQVch"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1401,
+        "media_key": "3_2108528287152758784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUL_TkKaYAA81Pj.jpg",
+        "width": 1174
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442350932977610752",
+        "conversation_id": "2108829508644053182",
+        "created_at": "2026-10-10T07:58:29.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T08:58:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108829508644053182"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lovelys2795828…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/lovelys27958283/status/2108528305339334794",
+              "start": 57,
+              "url": "https://t.co/VVuffoQVch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108829508644053182",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108528305339334794",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最后要照顾你爸的是你妈，要在医院跑来跑去是你妈，要处理后事的是你妈，你和你爸这个傻逼早点去了让你妈享福也是应该的 https://t.co/VVuffoQVch"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108528287152758784"
+          ]
+        },
+        "author_id": "1860372282",
+        "conversation_id": "2108528305339334794",
+        "created_at": "2026-10-09T12:01:37.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T13:01:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108528305339334794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1lZhge8tpd",
+              "end": 64,
+              "expanded_url": "https://x.com/Lovelys27958283/status/2108528305339334794/photo/1",
+              "media_key": "3_2108528287152758784",
+              "start": 41,
+              "url": "https://t.co/1lZhge8tpd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108528305339334794",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108528287152758784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3076,
+          "like_count": 6,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "世俗意义上来说男人在外面包是不道德的，但是每个男人都渴望一个温暖的港湾，唉:-( https://t.co/1lZhge8tpd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2108829508644053182",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 182,
+          "like_count": 1465,
+          "listed_count": 2,
+          "media_count": 242,
+          "tweet_count": 813
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-13T12:06:48.000Z",
+        "description": "老牌交友博主",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/qingqingdekeai…",
+                "end": 23,
+                "expanded_url": "https://t.me/qingqingdekeairichang",
+                "start": 0,
+                "url": "https://t.co/Ve371t04UA"
+              }
+            ]
+          }
+        },
+        "id": "1860372282",
+        "is_identity_verified": false,
+        "location": "mei社群",
+        "most_recent_tweet_id": "2108803953953812976",
+        "name": "小特",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1860372282/1769537377",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106401272819798016/oMHlprrn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 582,
+          "following_count": 1977,
+          "like_count": 159,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 132
+        },
+        "url": "https://t.co/Ve371t04UA",
+        "username": "Lovelys27958283",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

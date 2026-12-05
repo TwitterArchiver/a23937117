@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111397436807585792",
+        "3_2111397436803457025",
+        "3_2111397436795019264",
+        "3_2111397436799295488"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "conversation_id": "2111397446320296286",
+    "created_at": "2026-10-17T10:02:33.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T11:02:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111397446320296286"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/faGTbGJ2XL",
+          "end": 70,
+          "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+          "media_key": "3_2111397436807585792",
+          "start": 47,
+          "url": "https://t.co/faGTbGJ2XL"
+        },
+        {
+          "display_url": "pic.x.com/faGTbGJ2XL",
+          "end": 70,
+          "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+          "media_key": "3_2111397436803457025",
+          "start": 47,
+          "url": "https://t.co/faGTbGJ2XL"
+        },
+        {
+          "display_url": "pic.x.com/faGTbGJ2XL",
+          "end": 70,
+          "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+          "media_key": "3_2111397436795019264",
+          "start": 47,
+          "url": "https://t.co/faGTbGJ2XL"
+        },
+        {
+          "display_url": "pic.x.com/faGTbGJ2XL",
+          "end": 70,
+          "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+          "media_key": "3_2111397436799295488",
+          "start": 47,
+          "url": "https://t.co/faGTbGJ2XL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111397446320296286",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111397436807585792"
+      },
+      {
+        "media_key": "3_2111397436803457025"
+      },
+      {
+        "media_key": "3_2111397436795019264"
+      },
+      {
+        "media_key": "3_2111397436799295488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我好喜欢我在医院抢救的照片，血图已经满足不了我了，我已经整个坏掉了，就让我死在医院里可以吗。 https://t.co/faGTbGJ2XL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 937,
+        "media_key": "3_2111397436807585792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0wyDiWIAAk_Lw.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111397436803457025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0wyDhXIAEr1Vd.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2111397436795019264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0wyDfWYAAatqD.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2111397436799295488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0wyDgXoAApew2.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111397436807585792",
+            "3_2111397436803457025",
+            "3_2111397436795019264",
+            "3_2111397436799295488"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "conversation_id": "2111397446320296286",
+        "created_at": "2026-10-17T10:02:33.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:02:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111397446320296286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/faGTbGJ2XL",
+              "end": 70,
+              "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+              "media_key": "3_2111397436807585792",
+              "start": 47,
+              "url": "https://t.co/faGTbGJ2XL"
+            },
+            {
+              "display_url": "pic.x.com/faGTbGJ2XL",
+              "end": 70,
+              "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+              "media_key": "3_2111397436803457025",
+              "start": 47,
+              "url": "https://t.co/faGTbGJ2XL"
+            },
+            {
+              "display_url": "pic.x.com/faGTbGJ2XL",
+              "end": 70,
+              "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+              "media_key": "3_2111397436795019264",
+              "start": 47,
+              "url": "https://t.co/faGTbGJ2XL"
+            },
+            {
+              "display_url": "pic.x.com/faGTbGJ2XL",
+              "end": 70,
+              "expanded_url": "https://x.com/a23937117/status/2111397446320296286/photo/1",
+              "media_key": "3_2111397436799295488",
+              "start": 47,
+              "url": "https://t.co/faGTbGJ2XL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111397446320296286",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111397436807585792"
+          },
+          {
+            "media_key": "3_2111397436803457025"
+          },
+          {
+            "media_key": "3_2111397436795019264"
+          },
+          {
+            "media_key": "3_2111397436799295488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我好喜欢我在医院抢救的照片，血图已经满足不了我了，我已经整个坏掉了，就让我死在医院里可以吗。 https://t.co/faGTbGJ2XL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2111397446320296286",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 857,
+          "following_count": 182,
+          "like_count": 1465,
+          "listed_count": 2,
+          "media_count": 247,
+          "tweet_count": 821
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117710216313655296"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2117710222743752824",
+    "created_at": "2026-11-03T20:07:16.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T21:07:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117710222743752824"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 11,
+          "start": 3,
+          "tag": "cosplay"
+        },
+        {
+          "end": 16,
+          "start": 12,
+          "tag": "cos"
+        },
+        {
+          "end": 20,
+          "start": 17,
+          "tag": "猫猫"
+        },
+        {
+          "end": 29,
+          "start": 21,
+          "tag": "药屋少女的呢喃"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HYFoqBtEV7",
+          "end": 53,
+          "expanded_url": "https://x.com/a23937117/status/2117710222743752824/photo/1",
+          "media_key": "3_2117710216313655296",
+          "start": 30,
+          "url": "https://t.co/HYFoqBtEV7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117710222743752824",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2117710216313655296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "🈺\n\n#cosplay #cos #猫猫 #药屋少女的呢喃 https://t.co/HYFoqBtEV7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2117710216313655296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOeOLyXUAAtegy.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117710216313655296"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2117710222743752824",
+        "created_at": "2026-11-03T20:07:16.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T21:07:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117710222743752824"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 3,
+              "tag": "cosplay"
+            },
+            {
+              "end": 16,
+              "start": 12,
+              "tag": "cos"
+            },
+            {
+              "end": 20,
+              "start": 17,
+              "tag": "猫猫"
+            },
+            {
+              "end": 29,
+              "start": 21,
+              "tag": "药屋少女的呢喃"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HYFoqBtEV7",
+              "end": 53,
+              "expanded_url": "https://x.com/a23937117/status/2117710222743752824/photo/1",
+              "media_key": "3_2117710216313655296",
+              "start": 30,
+              "url": "https://t.co/HYFoqBtEV7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117710222743752824",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2117710216313655296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🈺\n\n#cosplay #cos #猫猫 #药屋少女的呢喃 https://t.co/HYFoqBtEV7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2117710222743752824",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 913,
+          "following_count": 179,
+          "like_count": 1464,
+          "listed_count": 2,
+          "media_count": 257,
+          "tweet_count": 840
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

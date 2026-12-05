@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110968740099571712",
+        "3_2110968741659844608",
+        "3_2110968741697576960"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "conversation_id": "2110968750413685073",
+    "created_at": "2026-10-16T05:39:04.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T06:39:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110968750413685073"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 12,
+          "start": 9,
+          "tag": "水烟"
+        },
+        {
+          "end": 16,
+          "start": 13,
+          "tag": "烟代"
+        },
+        {
+          "end": 21,
+          "start": 17,
+          "tag": "电子烟"
+        },
+        {
+          "end": 25,
+          "start": 22,
+          "tag": "香烟"
+        },
+        {
+          "end": 29,
+          "start": 26,
+          "tag": "纸烟"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gfXWmjOlJb",
+          "end": 53,
+          "expanded_url": "https://x.com/a23937117/status/2110968750413685073/photo/1",
+          "media_key": "3_2110968740099571712",
+          "start": 30,
+          "url": "https://t.co/gfXWmjOlJb"
+        },
+        {
+          "display_url": "pic.x.com/gfXWmjOlJb",
+          "end": 53,
+          "expanded_url": "https://x.com/a23937117/status/2110968750413685073/photo/1",
+          "media_key": "3_2110968741659844608",
+          "start": 30,
+          "url": "https://t.co/gfXWmjOlJb"
+        },
+        {
+          "display_url": "pic.x.com/gfXWmjOlJb",
+          "end": 53,
+          "expanded_url": "https://x.com/a23937117/status/2110968750413685073/photo/1",
+          "media_key": "3_2110968741697576960",
+          "start": 30,
+          "url": "https://t.co/gfXWmjOlJb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110968750413685073",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110968740099571712"
+      },
+      {
+        "media_key": "3_2110968741659844608"
+      },
+      {
+        "media_key": "3_2110968741697576960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "有没有宝宝想要\n\n#水烟 #烟代 #电子烟 #香烟 #纸烟 https://t.co/gfXWmjOlJb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2110968740099571712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuq4n2WwAA3Q3s.jpg",
+        "width": 1232
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2110968741659844608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuq4tqWoAAFsTs.jpg",
+        "width": 932
+      },
+      {
+        "height": 1065,
+        "media_key": "3_2110968741697576960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUuq4tzWYAAqFjV.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110968740099571712",
+            "3_2110968741659844608",
+            "3_2110968741697576960"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "conversation_id": "2110968750413685073",
+        "created_at": "2026-10-16T05:39:04.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T06:39:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110968750413685073"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 9,
+              "tag": "水烟"
+            },
+            {
+              "end": 16,
+              "start": 13,
+              "tag": "烟代"
+            },
+            {
+              "end": 21,
+              "start": 17,
+              "tag": "电子烟"
+            },
+            {
+              "end": 25,
+              "start": 22,
+              "tag": "香烟"
+            },
+            {
+              "end": 29,
+              "start": 26,
+              "tag": "纸烟"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gfXWmjOlJb",
+              "end": 53,
+              "expanded_url": "https://x.com/a23937117/status/2110968750413685073/photo/1",
+              "media_key": "3_2110968740099571712",
+              "start": 30,
+              "url": "https://t.co/gfXWmjOlJb"
+            },
+            {
+              "display_url": "pic.x.com/gfXWmjOlJb",
+              "end": 53,
+              "expanded_url": "https://x.com/a23937117/status/2110968750413685073/photo/1",
+              "media_key": "3_2110968741659844608",
+              "start": 30,
+              "url": "https://t.co/gfXWmjOlJb"
+            },
+            {
+              "display_url": "pic.x.com/gfXWmjOlJb",
+              "end": 53,
+              "expanded_url": "https://x.com/a23937117/status/2110968750413685073/photo/1",
+              "media_key": "3_2110968741697576960",
+              "start": 30,
+              "url": "https://t.co/gfXWmjOlJb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110968750413685073",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110968740099571712"
+          },
+          {
+            "media_key": "3_2110968741659844608"
+          },
+          {
+            "media_key": "3_2110968741697576960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有没有宝宝想要\n\n#水烟 #烟代 #电子烟 #香烟 #纸烟 https://t.co/gfXWmjOlJb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2110968750413685073",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 182,
+          "like_count": 1465,
+          "listed_count": 2,
+          "media_count": 245,
+          "tweet_count": 819
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

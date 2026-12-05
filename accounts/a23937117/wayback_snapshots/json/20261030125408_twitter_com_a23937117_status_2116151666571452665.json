@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116053642470215680"
+      ],
+      "media_source_tweet_id": [
+        "2116054126010499094"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "conversation_id": "2116151666571452665",
+    "created_at": "2026-10-30T12:54:08.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T13:54:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116151666571452665"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1574358430877261824",
+          "start": 3,
+          "username": "momoai_daily"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/P0wNzQdcle",
+          "end": 59,
+          "expanded_url": "https://x.com/momoai_daily/status/2116054126010499094/photo/1",
+          "media_key": "3_2116053642470215680",
+          "start": 36,
+          "url": "https://t.co/P0wNzQdcle"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116151666571452665",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116053642470215680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116054126010499094",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @momoai_daily: 这根本……就不是人类可以承受的文字 https://t.co/P0wNzQdcle"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1874,
+        "media_key": "3_2116053642470215680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV27k5Ub0AABOqF.jpg",
+        "width": 1178
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116053642470215680"
+          ],
+          "media_source_tweet_id": [
+            "2116054126010499094"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "conversation_id": "2116151666571452665",
+        "created_at": "2026-10-30T12:54:08.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:54:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116151666571452665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1574358430877261824",
+              "start": 3,
+              "username": "momoai_daily"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/P0wNzQdcle",
+              "end": 59,
+              "expanded_url": "https://x.com/momoai_daily/status/2116054126010499094/photo/1",
+              "media_key": "3_2116053642470215680",
+              "start": 36,
+              "url": "https://t.co/P0wNzQdcle"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116151666571452665",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116053642470215680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116054126010499094",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @momoai_daily: 这根本……就不是人类可以承受的文字 https://t.co/P0wNzQdcle"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116053642470215680"
+          ]
+        },
+        "author_id": "1574358430877261824",
+        "conversation_id": "2116054126010499094",
+        "created_at": "2026-10-30T06:26:32.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T07:26:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116054126010499094"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/P0wNzQdcle",
+              "end": 41,
+              "expanded_url": "https://x.com/momoai_daily/status/2116054126010499094/photo/1",
+              "media_key": "3_2116053642470215680",
+              "start": 18,
+              "url": "https://t.co/P0wNzQdcle"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116054126010499094",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116053642470215680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 259,
+          "impression_count": 179339,
+          "like_count": 1708,
+          "quote_count": 10,
+          "reply_count": 88,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "这根本……就不是人类可以承受的文字 https://t.co/P0wNzQdcle"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2116151666571452665",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 915,
+          "following_count": 179,
+          "like_count": 1462,
+          "listed_count": 2,
+          "media_count": 251,
+          "tweet_count": 830
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-26T11:21:29.000Z",
+        "description": "🕹️ 04 央企裸辞｜一个爱玩 AI 的英语博主\n🌍 雅思7.5 · 日语 N2｜持续分享 AI +语言学习干货\n💻 偶尔抽象｜所有内容纯小白友好、文科生友好\n🔗 tg 交流群：https://t.co/fhClpBHzg2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/MomoIntelligen…",
+                "end": 112,
+                "expanded_url": "http://t.me/MomoIntelligence",
+                "start": 89,
+                "url": "https://t.co/fhClpBHzg2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "p2.cloud-ie.cc/#/register?cod…",
+                "end": 23,
+                "expanded_url": "https://p2.cloud-ie.cc/#/register?code=hC59hua4",
+                "start": 0,
+                "url": "https://t.co/tuQ79yFz1e"
+              }
+            ]
+          }
+        },
+        "id": "1574358430877261824",
+        "is_identity_verified": false,
+        "location": "自用梯子👉",
+        "most_recent_tweet_id": "2116139433108050077",
+        "name": "momoai沫沫🫧",
+        "pinned_tweet_id": "2104136225120772358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1574358430877261824/1788172359",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081237462513246208/6jG6GpFf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9815,
+          "following_count": 1656,
+          "like_count": 7554,
+          "listed_count": 45,
+          "media_count": 378,
+          "tweet_count": 5714
+        },
+        "url": "https://t.co/tuQ79yFz1e",
+        "username": "momoai_daily",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

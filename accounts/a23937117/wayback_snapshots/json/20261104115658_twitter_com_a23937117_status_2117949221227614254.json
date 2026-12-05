@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117949215359877120"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "conversation_id": "2117949221227614254",
+    "created_at": "2026-11-04T11:56:58.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T12:56:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117949221227614254"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 16,
+          "start": 12,
+          "tag": "三丽鸥"
+        },
+        {
+          "end": 20,
+          "start": 17,
+          "tag": "香烟"
+        },
+        {
+          "end": 24,
+          "start": 21,
+          "tag": "烟代"
+        },
+        {
+          "end": 28,
+          "start": 25,
+          "tag": "纸烟"
+        },
+        {
+          "end": 32,
+          "start": 29,
+          "tag": "爆珠"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xHPTKaZ2Pl",
+          "end": 56,
+          "expanded_url": "https://x.com/a23937117/status/2117949221227614254/photo/1",
+          "media_key": "3_2117949215359877120",
+          "start": 33,
+          "url": "https://t.co/xHPTKaZ2Pl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117949221227614254",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117949215359877120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这个有条卖啦，全口味\n\n#三丽鸥 #香烟 #烟代 #纸烟 #爆珠 https://t.co/xHPTKaZ2Pl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2117949215359877120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR3lwnXwAABxq-.jpg",
+        "width": 808
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117949215359877120"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "conversation_id": "2117949221227614254",
+        "created_at": "2026-11-04T11:56:58.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:56:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117949221227614254"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 12,
+              "tag": "三丽鸥"
+            },
+            {
+              "end": 20,
+              "start": 17,
+              "tag": "香烟"
+            },
+            {
+              "end": 24,
+              "start": 21,
+              "tag": "烟代"
+            },
+            {
+              "end": 28,
+              "start": 25,
+              "tag": "纸烟"
+            },
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "爆珠"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xHPTKaZ2Pl",
+              "end": 56,
+              "expanded_url": "https://x.com/a23937117/status/2117949221227614254/photo/1",
+              "media_key": "3_2117949215359877120",
+              "start": 33,
+              "url": "https://t.co/xHPTKaZ2Pl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117949221227614254",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117949215359877120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个有条卖啦，全口味\n\n#三丽鸥 #香烟 #烟代 #纸烟 #爆珠 https://t.co/xHPTKaZ2Pl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2117949221227614254",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 912,
+          "following_count": 179,
+          "like_count": 1466,
+          "listed_count": 2,
+          "media_count": 259,
+          "tweet_count": 846
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

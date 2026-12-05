@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108231780310392832"
+      ]
+    },
+    "author_id": "1442350932977610752",
+    "conversation_id": "2108231787956543756",
+    "created_at": "2026-10-08T16:23:21.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T17:23:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108231787956543756"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 44,
+          "start": 41,
+          "tag": "oc"
+        },
+        {
+          "end": 48,
+          "start": 45,
+          "tag": "束涟"
+        },
+        {
+          "end": 51,
+          "start": 49,
+          "tag": "辰"
+        },
+        {
+          "end": 55,
+          "start": 52,
+          "tag": "辰束"
+        },
+        {
+          "end": 61,
+          "start": 56,
+          "tag": "原创角色"
+        },
+        {
+          "end": 67,
+          "start": 62,
+          "tag": "稿件展示"
+        },
+        {
+          "end": 71,
+          "start": 69,
+          "tag": "稿"
+        },
+        {
+          "end": 75,
+          "start": 72,
+          "tag": "bg"
+        },
+        {
+          "end": 79,
+          "start": 76,
+          "tag": "BG"
+        },
+        {
+          "end": 83,
+          "start": 80,
+          "tag": "设子"
+        },
+        {
+          "end": 88,
+          "start": 85,
+          "tag": "自设"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7uwZGxFwY4",
+          "end": 112,
+          "expanded_url": "https://x.com/a23937117/status/2108231787956543756/photo/1",
+          "media_key": "3_2108231780310392832",
+          "start": 89,
+          "url": "https://t.co/7uwZGxFwY4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108231787956543756",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108231780310392832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": true,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "小情侣就这样抱抱，束涟玩头发的时候，辰已经在担忧周围有没有人看占有欲爆棚www\n\n#oc #束涟 #辰 #辰束 #原创角色 #稿件展示  #稿 #bg #BG #设子  #自设 https://t.co/7uwZGxFwY4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108231780310392832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHxomGXIAATE9f.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108231780310392832"
+          ]
+        },
+        "author_id": "1442350932977610752",
+        "conversation_id": "2108231787956543756",
+        "created_at": "2026-10-08T16:23:21.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:23:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108231787956543756"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "oc"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "束涟"
+            },
+            {
+              "end": 51,
+              "start": 49,
+              "tag": "辰"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "辰束"
+            },
+            {
+              "end": 61,
+              "start": 56,
+              "tag": "原创角色"
+            },
+            {
+              "end": 67,
+              "start": 62,
+              "tag": "稿件展示"
+            },
+            {
+              "end": 71,
+              "start": 69,
+              "tag": "稿"
+            },
+            {
+              "end": 75,
+              "start": 72,
+              "tag": "bg"
+            },
+            {
+              "end": 79,
+              "start": 76,
+              "tag": "BG"
+            },
+            {
+              "end": 83,
+              "start": 80,
+              "tag": "设子"
+            },
+            {
+              "end": 88,
+              "start": 85,
+              "tag": "自设"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7uwZGxFwY4",
+              "end": 112,
+              "expanded_url": "https://x.com/a23937117/status/2108231787956543756/photo/1",
+              "media_key": "3_2108231780310392832",
+              "start": 89,
+              "url": "https://t.co/7uwZGxFwY4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108231787956543756",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108231780310392832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "小情侣就这样抱抱，束涟玩头发的时候，辰已经在担忧周围有没有人看占有欲爆棚www\n\n#oc #束涟 #辰 #辰束 #原创角色 #稿件展示  #稿 #bg #BG #设子  #自设 https://t.co/7uwZGxFwY4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2108231787956543756",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 181,
+          "like_count": 1463,
+          "listed_count": 2,
+          "media_count": 242,
+          "tweet_count": 810
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

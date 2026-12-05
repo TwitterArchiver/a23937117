@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1442350932977610752",
+    "conversation_id": "2107955179408806231",
+    "created_at": "2026-10-07T22:04:13.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T23:04:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107955179408806231"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiaomidawang77…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/xiaomidawang77/status/2107802978094846068",
+          "start": 6,
+          "url": "https://t.co/KDLyL2NAKN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107955179408806231",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107802978094846068",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "简直就是我 https://t.co/KDLyL2NAKN"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442350932977610752",
+        "conversation_id": "2107955179408806231",
+        "created_at": "2026-10-07T22:04:13.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T23:04:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107955179408806231"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiaomidawang77…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/xiaomidawang77/status/2107802978094846068",
+              "start": 6,
+              "url": "https://t.co/KDLyL2NAKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107955179408806231",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107802978094846068",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "简直就是我 https://t.co/KDLyL2NAKN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1171358492046675968",
+        "conversation_id": "2107802978094846068",
+        "created_at": "2026-10-07T11:59:25.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T12:59:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107802978094846068"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107802978094846068",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 52064,
+          "like_count": 1416,
+          "quote_count": 34,
+          "reply_count": 172,
+          "retweet_count": 88
+        },
+        "reply_settings": "everyone",
+        "text": "你想象一下，当你决定不谈恋爱之后，有一个人突然闯进你的生活，说喜欢你愿意包容你接纳你的一切，不谈也愿意默默守护你，持续一段时间，你被他感化，选择再相信一次爱情，然后这个人立马给你拉了个史无前例的雷霆大屎。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2107955179408806231",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 181,
+          "like_count": 1460,
+          "listed_count": 2,
+          "media_count": 239,
+          "tweet_count": 803
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-10T09:43:38.000Z",
+        "description": "小米大王💫号主是傻子 不接置顶\n防走丢：@mili07190\n📪：https://t.co/5SqnuHrWz5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 20,
+                "username": "mili07190"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/xiaomidawang77",
+                "end": 56,
+                "expanded_url": "https://ngl.link/xiaomidawang77",
+                "start": 33,
+                "url": "https://t.co/5SqnuHrWz5"
+              }
+            ]
+          }
+        },
+        "id": "1171358492046675968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107917040334012714",
+        "name": "小米",
+        "pinned_tweet_id": "2100916450391203975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1171358492046675968/1789647774",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100561081370284033/nQHOwUmr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3053,
+          "following_count": 145,
+          "like_count": 4382,
+          "listed_count": 1,
+          "media_count": 54,
+          "tweet_count": 2626
+        },
+        "url": "",
+        "username": "XiaoMiDaWang77",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

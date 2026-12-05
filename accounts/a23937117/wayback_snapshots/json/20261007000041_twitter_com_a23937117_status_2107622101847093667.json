@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1442350932977610752",
+    "conversation_id": "2107445021838565395",
+    "created_at": "2026-10-07T00:00:41.000Z",
+    "display_text_range": [
+      14,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T01:00:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107622101847093667"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1912326279468122112",
+          "start": 0,
+          "username": "opitia255274"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107622101847093667",
+    "in_reply_to_user_id": "1912326279468122112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107445021838565395",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@opitia255274 吞药最没痛感如果不是我抢救快我就没了，但是记得快，大量，吃相克的，大量毒性高的碳酸锂之类，而且国内很多药做了防吞，吃大量会吐，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442350932977610752",
+        "conversation_id": "2107445021838565395",
+        "created_at": "2026-10-07T00:00:41.000Z",
+        "display_text_range": [
+          14,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T01:00:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107622101847093667"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1912326279468122112",
+              "start": 0,
+              "username": "opitia255274"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107622101847093667",
+        "in_reply_to_user_id": "1912326279468122112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107445021838565395",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@opitia255274 吞药最没痛感如果不是我抢救快我就没了，但是记得快，大量，吃相克的，大量毒性高的碳酸锂之类，而且国内很多药做了防吞，吃大量会吐，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1912326279468122112",
+        "conversation_id": "2107445021838565395",
+        "created_at": "2026-10-06T12:17:02.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T13:17:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107445021838565395"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107445021838565395",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3634,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 36,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "上吊，割腕，吞药哪个死法更轻松一点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2107622101847093667",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865,
+          "following_count": 181,
+          "like_count": 1445,
+          "listed_count": 2,
+          "media_count": 237,
+          "tweet_count": 792
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-16T02:05:00.000Z",
+        "description": "防走丢@opitia255275\n可以叫我戒仙或者虾仁猪",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 3,
+                "username": "opitia255275"
+              }
+            ]
+          }
+        },
+        "id": "1912326279468122112",
+        "is_identity_verified": false,
+        "location": "🚪88/288/688（私信只回口令）",
+        "most_recent_tweet_id": "2107502557937717291",
+        "name": "戒撸的仙人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912326279468122112/1775146759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091557648147816448/mgs4jONZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6154,
+          "following_count": 329,
+          "like_count": 9606,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 3850
+        },
+        "url": "",
+        "username": "opitia255274",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

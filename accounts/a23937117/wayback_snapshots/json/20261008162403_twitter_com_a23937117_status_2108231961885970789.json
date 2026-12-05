@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1442350932977610752",
+    "conversation_id": "2108231961885970789",
+    "created_at": "2026-10-08T16:24:03.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T17:24:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108231961885970789"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1408060130285920257",
+          "start": 3,
+          "username": "Akiraoo3i5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108231961885970789",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 70
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107859777305092382",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Akiraoo3i5: 不要轻易说分开，不要随便讲狠话，不要赌气，不要翻旧账，不要争吵，不要矛盾，不要敷衍，不要忽视，不要漠视眼泪，不要各自内耗，不要互相折磨，不要消耗，不要猜忌，不要隐瞒，不要言语伤害，不要冷暴力，不要背叛，不要出轨，不要家暴。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442350932977610752",
+        "conversation_id": "2108231961885970789",
+        "created_at": "2026-10-08T16:24:03.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108231961885970789"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1408060130285920257",
+              "start": 3,
+              "username": "Akiraoo3i5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108231961885970789",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 70
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107859777305092382",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Akiraoo3i5: 不要轻易说分开，不要随便讲狠话，不要赌气，不要翻旧账，不要争吵，不要矛盾，不要敷衍，不要忽视，不要漠视眼泪，不要各自内耗，不要互相折磨，不要消耗，不要猜忌，不要隐瞒，不要言语伤害，不要冷暴力，不要背叛，不要出轨，不要家暴。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1408060130285920257",
+        "conversation_id": "2107859777305092382",
+        "created_at": "2026-10-07T15:45:07.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:45:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107859777305092382"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107859777305092382",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 8368,
+          "like_count": 421,
+          "quote_count": 3,
+          "reply_count": 60,
+          "retweet_count": 70
+        },
+        "reply_settings": "everyone",
+        "text": "不要轻易说分开，不要随便讲狠话，不要赌气，不要翻旧账，不要争吵，不要矛盾，不要敷衍，不要忽视，不要漠视眼泪，不要各自内耗，不要互相折磨，不要消耗，不要猜忌，不要隐瞒，不要言语伤害，不要冷暴力，不要背叛，不要出轨，不要家暴。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2108231961885970789",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2106142585203073469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 181,
+          "like_count": 1464,
+          "listed_count": 2,
+          "media_count": 242,
+          "tweet_count": 811
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-24T13:51:17.000Z",
+        "description": "自言自语  有点社恐",
+        "id": "1408060130285920257",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2108230096985399612",
+        "name": "アキラ",
+        "pinned_tweet_id": "2104849940950532440",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1408060130285920257/1784581126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104849816446730240/p85zKIUT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 455,
+          "like_count": 6724,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 2041
+        },
+        "url": "",
+        "username": "Akiraoo3i5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
