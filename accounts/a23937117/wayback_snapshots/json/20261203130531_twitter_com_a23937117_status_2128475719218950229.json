@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1442350932977610752",
+    "conversation_id": "2128475719218950229",
+    "created_at": "2026-12-03T13:05:31.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T14:05:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128475719218950229"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hikari285/stat…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/hikari285/status/2108875659003236419",
+          "start": 7,
+          "url": "https://t.co/O4WhvUQ1Jl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128475719218950229",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108875659003236419",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也在群里呀 https://t.co/O4WhvUQ1Jl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 820,
+        "media_key": "3_2108875357470568448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69t2bsAAmIU3.jpg",
+        "width": 996
+      },
+      {
+        "height": 1948,
+        "media_key": "3_2108875358430973953",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69xbaUAE4cLF.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1936,
+        "media_key": "3_2108875358384832513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69xQaQAEPwpQ.jpg",
+        "width": 1068
+      },
+      {
+        "height": 1952,
+        "media_key": "3_2108875358410063872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ69xWbQAAPU5Y.jpg",
+        "width": 1076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442350932977610752",
+        "conversation_id": "2128475719218950229",
+        "created_at": "2026-12-03T13:05:31.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T14:05:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128475719218950229"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hikari285/stat…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/hikari285/status/2108875659003236419",
+              "start": 7,
+              "url": "https://t.co/O4WhvUQ1Jl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128475719218950229",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108875659003236419",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也在群里呀 https://t.co/O4WhvUQ1Jl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108875357470568448",
+            "3_2108875358430973953",
+            "3_2108875358384832513",
+            "3_2108875358410063872"
+          ]
+        },
+        "author_id": "1360993383683006465",
+        "conversation_id": "2108875659003236419",
+        "created_at": "2026-10-10T11:01:52.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:01:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108875659003236419"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 38,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 47,
+              "start": 43,
+              "tag": "地雷系"
+            },
+            {
+              "end": 51,
+              "start": 48,
+              "tag": "穿孔"
+            },
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "分舌"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "纯绿"
+            },
+            {
+              "end": 64,
+              "start": 61,
+              "tag": "半绿"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/1",
+              "media_key": "3_2108875357470568448",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/2",
+              "media_key": "3_2108875358430973953",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/3",
+              "media_key": "3_2108875358384832513",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            },
+            {
+              "display_url": "pic.x.com/N4nnnW4pqx",
+              "end": 88,
+              "expanded_url": "https://x.com/hikari285/status/2108875659003236419/photo/4",
+              "media_key": "3_2108875358410063872",
+              "start": 65,
+              "url": "https://t.co/N4nnnW4pqx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108875659003236419",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108875357470568448"
+          },
+          {
+            "media_key": "3_2108875358430973953"
+          },
+          {
+            "media_key": "3_2108875358384832513"
+          },
+          {
+            "media_key": "3_2108875358410063872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3363,
+          "like_count": 9,
+          "quote_count": 6,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "有来我们🚪哥🚪妹群一起玩的嘛？男生🧧进，女生验证进哦\n详细可私信或扫码咨询\n#门槛妹 #地雷系 #穿孔 #分舌 \n#纯绿 #半绿 https://t.co/N4nnnW4pqx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-27T04:51:12.000Z",
+        "description": "本体是小豹/bpd/癔症/双相精神疾病——南美洲裔 \n🚪188纯绿\n长期海外 烟代/塔罗占卜/中文/西文/英文 泛性恋 M-brat-sub-K9",
+        "id": "1442350932977610752",
+        "is_identity_verified": false,
+        "location": "arg",
+        "most_recent_tweet_id": "2128475719218950229",
+        "name": "🥥雪豹˗ˋˏ꒰ঌ✞໒꒱ˎˊ˗（烟代）（塔罗）",
+        "pinned_tweet_id": "2117715770868216089",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442350932977610752/1666958468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103324203118166016/UuEx7NAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 898,
+          "following_count": 174,
+          "like_count": 1466,
+          "listed_count": 2,
+          "media_count": 253,
+          "tweet_count": 840
+        },
+        "url": "",
+        "username": "a23937117",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-14T16:44:52.000Z",
+        "description": "药学工作/兴趣广泛/S/小⭕️微大\nod/喜欢地雷系和有疤痕的绝对领域",
+        "id": "1360993383683006465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128399403425943721",
+        "name": "Hikaru285",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950432803302043649/qJ03GZum_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 348,
+          "following_count": 2188,
+          "like_count": 533,
+          "listed_count": 5,
+          "media_count": 21,
+          "tweet_count": 236
+        },
+        "url": "",
+        "username": "hikari285",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
